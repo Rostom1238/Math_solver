@@ -1,0 +1,87 @@
+/* === Global === */
+QWidget {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: 'Lato', 'Segoe UI', sans-serif;
+    font-size: 20px;
+}
+
+/* === Titre principal === */
+#title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #a5d6ff;
+    margin-bottom: 20px;
+    qproperty-alignment: AlignCenter;
+}
+
+/* === Labels pour a, b, c === */
+QLabel#abcLabel {
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+    padding-left: 4px;       /* rapprocher du champ */
+    min-width: 60px;           /* espace fixe à droite pour alignement propre */
+}
+
+/* === Champs d’entrée (a, b, c) === */
+QLineEdit {
+    background-color: #1e1e1e;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: #ffffff;
+    font-size: 16px;
+    min-width: 300px;
+    max-width: 500px;
+    min-height: 50
+
+}
+
+/* === Boutons === */
+QPushButton {
+    background-color: #2c2c2c;
+    color: #f0f0f0;
+    padding: 10px 16px;
+    border: 1px solid #444;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+}
+QPushButton:hover {
+    background-color: #3d3d3d;
+}
+QPushButton:pressed {
+    background-color: #1b1b1b;
+}
+
+/* === Résultat === */
+#resultLabel {
+    background-color: #1e1e1e;
+    border: 1px solid #555;
+    border-radius: 12px;
+    padding: 20px;
+    font-size: 23px;
+    font-weight: bold;
+    color: #81d4fa;
+    margin-top: 20px;
+    qproperty-alignment: AlignCenter;
+}
+
+/* === Tips / Astuces === */
+#tips {
+    color: #99c1ff;
+    background-color: #1b1b1b;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* === Checkbox "mode apprentissage" === */
+QCheckBox {
+    font-size: 15px;
+    color: #dddddd;
+    padding: 5px;
+}
